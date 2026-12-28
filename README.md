@@ -1,4 +1,5 @@
 ## Hi there 👋
+#我是潘柏丞，正在学习开源软件开发实践。本课程的目标是学习开源有关的知识。
 
 <!--
 **4suka1angley/4suka1angley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
